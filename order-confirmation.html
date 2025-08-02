@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation - Campus Canteen</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Campus Canteen</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+                <a href="login.html" class="user-icon">
+                    <i class="fas fa-user"></i>
+                </a>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="confirmation-section">
+        <div class="container">
+            <div class="confirmation-card">
+                <div class="confirmation-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h1>Order Confirmed!</h1>
+                <p>Your order <span id="order-number">#ORD12345</span> has been successfully placed</p>
+
+                <div class="confirmation-details">
+                    <div class="confirmation-box">
+                        <h3>Order Details</h3>
+                        <div class="order-date">
+                            <span id="order-date">March 16, 2025</span>
+                        </div>
+                        <div class="order-items" id="confirmation-items">
+                            <!-- Order items will be loaded here via JavaScript -->
+                        </div>
+                        <div class="order-total">
+                            <span>Total</span>
+                            <span id="confirmation-total">Rs. 0</span>
+                        </div>
+                    </div>
+
+                    <div class="confirmation-box">
+                        <h3>Pickup Information</h3>
+                        <div class="pickup-info">
+                            <p><i class="fas fa-clock"></i> Ready for pickup at: <span id="pickup-time">12:30 PM</span></p>
+                            <p><i class="fas fa-map-marker-alt"></i> Campus Canteen, Main Building</p>
+                        </div>
+                    </div>
+
+                    <div class="confirmation-box">
+                        <h3>Payment Information</h3>
+                        <div class="payment-info">
+                            <p>Payment Method: <span id="payment-method">eSewa</span></p>
+                            <p>Payment Status: <span class="status-completed">Completed</span></p>
+                            <p>Transaction ID: <span id="transaction-id">ESW123456789</span></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="confirmation-actions">
+                    <a href="orders.html" class="btn btn-primary">Track Your Order</a>
+                    <a href="menu.html" class="btn btn-outline">Continue Shopping</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h3>Campus Canteen</h3>
+                    <p>Your go-to place for delicious meals on campus. Order online and skip the wait!</p>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Main Campus Building, University Road</p>
+                        <p><i class="fas fa-phone"></i> +977-1-XXXXXXX</p>
+                        <p><i class="fas fa-envelope"></i> info@campuscanteen.com</p>
+                    </div>
+                </div>
+                <div class="footer-section links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="orders.html">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section hours">
+                    <h3>Opening Hours</h3>
+                    <ul>
+                        <li>Monday - Friday: 7:30 AM - 8:00 PM</li>
+                        <li>Saturday: 8:00 AM - 6:00 PM</li>
+                        <li>Sunday: Closed</li>
+                    </ul>
+                </div>
+                <div class="footer-section newsletter">
+                    <h3>Subscribe to Newsletter</h3>
+                    <p>Get updates on special offers and new menu items</p>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Campus Canteen. All rights reserved.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="order-confirmation.js"></script>
+</body>
+</html>

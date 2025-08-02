@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Canteen - Food Ordering System</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Campus Canteen</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+                <a href="login.html" class="user-icon">
+                    <i class="fas fa-user"></i>
+                </a>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Campus Canteen Management System</h1>
+                <p>Order your favorite meals online, pay with ease, and enjoy delicious food without the wait.</p>
+                <div class="hero-buttons">
+                    <a href="menu.html" class="btn btn-primary">Order Now <i class="fas fa-arrow-right"></i></a>
+                    <a href="about.html" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/biryani.jpg" alt="Delicious food">
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>Enjoy the best canteen experience with our services</p>
+            </div>
+            <div class="feature-cards">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Browse Menu</h3>
+                    <p>Explore our wide variety of meals and snacks</p>
+                    <a href="menu.html" class="btn btn-outline">View Menu <i class="fas fa-chevron-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>Order Online</h3>
+                    <p>Skip the line and order ahead</p>
+                    <a href="menu.html" class="btn btn-primary">Order Now <i class="fas fa-chevron-right"></i></a>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <h3>Special Offers</h3>
+                    <p>Check out our daily specials and combos</p>
+                    <a href="specials.html" class="btn btn-outline">View Specials <i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-items">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Items</h2>
+                <p>Try our most popular dishes loved by students and faculty</p>
+            </div>
+            <div class="food-items" id="featured-items">
+                <!-- Food items will be loaded here via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Customers Say</h2>
+                <p>Feedback from our satisfied customers</p>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <p>"The food is always fresh and delicious. The online ordering system makes it so convenient to grab lunch between classes!"</p>
+                        <div class="testimonial-author">
+                            <img src="/biryani.jpg" alt="User">
+                            <div>
+                                <h4>Sarah Johnson</h4>
+                                <p>Computer Science Student</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <p>"I love the variety of options available. The payment system is seamless and the pickup is always on time."</p>
+                        <div class="testimonial-author">
+                            <img src="/biryani.jpg" alt="User">
+                            <div>
+                                <h4>Michael Chen</h4>
+                                <p>Engineering Faculty</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <p>"The special meal combos are perfect for students on a budget. Great food at reasonable prices!"</p>
+                        <div class="testimonial-author">
+                            <img src="/biryani.jpg" alt="User">
+                            <div>
+                                <h4>Emily Rodriguez</h4>
+                                <p>Business Student</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button id="prev-testimonial"><i class="fas fa-chevron-left"></i></button>
+                    <button id="next-testimonial"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h3>Campus Canteen</h3>
+                    <p>Your go-to place for delicious meals on campus. Order online and skip the wait!</p>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Main Campus Building, University Road</p>
+                        <p><i class="fas fa-phone"></i> +977-1-XXXXXXX</p>
+                        <p><i class="fas fa-envelope"></i> info@campuscanteen.com</p>
+                    </div>
+                </div>
+                <div class="footer-section links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="orders.html">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section hours">
+                    <h3>Opening Hours</h3>
+                    <ul>
+                        <li>Monday - Friday: 7:30 AM - 8:00 PM</li>
+                        <li>Saturday: 8:00 AM - 6:00 PM</li>
+                        <li>Sunday: Closed</li>
+                    </ul>
+                </div>
+                <div class="footer-section newsletter">
+                    <h3>Subscribe to Newsletter</h3>
+                    <p>Get updates on special offers and new menu items</p>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Campus Canteen. All rights reserved.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="home.js"></script>
+</body>
+</html>

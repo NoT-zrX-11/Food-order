@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Campus Canteen</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Campus Canteen</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span id="cart-count">0</span>
+                </a>
+                <a href="login.html" class="user-icon">
+                    <i class="fas fa-user"></i>
+                </a>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <div class="container">
+            <h1>Checkout</h1>
+            <p>Complete your order with secure payment</p>
+        </div>
+    </section>
+
+    <section class="checkout-section">
+        <div class="container">
+            <div class="back-link">
+                <a href="cart.html"><i class="fas fa-arrow-left"></i> Back to Cart</a>
+            </div>
+
+            <div class="checkout-container">
+                <div class="checkout-form">
+                    <form id="checkout-form">
+                        <div class="form-section">
+                            <h2>Contact Information</h2>
+                            <p class="subtitle">We'll use this to contact you about your order</p>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="first-name">First Name</label>
+                                    <input type="text" id="first-name" name="first-name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="last-name">Last Name</label>
+                                    <input type="text" id="last-name" name="last-name" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h2>Pickup Details</h2>
+                            <p class="subtitle">Choose when you'd like to pick up your order</p>
+                            <div class="form-group">
+                                <label for="pickup-time">Pickup Time</label>
+                                <input type="time" id="pickup-time" name="pickup-time" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="pickup-note">Additional Notes</label>
+                                <input type="text" id="pickup-note" name="pickup-note" placeholder="Any special instructions for pickup">
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h2>Payment Method</h2>
+                            <p class="subtitle">Choose your preferred payment method</p>
+                            
+                            <div class="payment-tabs">
+                                <div class="payment-tab-headers">
+                                    <button type="button" class="payment-tab active" data-tab="mobile">Mobile Banking</button>
+                                    <button type="button" class="payment-tab" data-tab="wallet">E-Wallet</button>
+                                    <button type="button" class="payment-tab" data-tab="cash">Cash on Pickup</button>
+                                </div>
+                                
+                                <div class="payment-tab-content active" id="mobile-tab">
+                                    <div class="form-group">
+                                        <label>Select Bank</label>
+                                        <div class="radio-cards">
+                                            <div class="radio-card">
+                                                <input type="radio" id="global" name="bank" value="global" checked>
+                                                <label for="global">
+                                                    <i class="fas fa-landmark"></i>
+                                                    <span>Global IME Bank</span>
+                                                </label>
+                                            </div>
+                                            <div class="radio-card">
+                                                <input type="radio" id="nabil" name="bank" value="nabil">
+                                                <label for="nabil">
+                                                    <i class="fas fa-landmark"></i>
+                                                    <span>Nabil Bank</span>
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="account-number">Account Number</label>
+                                        <input type="text" id="account-number" name="account-number">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="mobile-pin">Mobile Banking PIN</label>
+                                        <input type="password" id="mobile-pin" name="mobile-pin">
+                                    </div>
+                                </div>
+                                
+                                <div class="payment-tab-content" id="wallet-tab">
+                                    <div class="form-group">
+                                        <label>Select E-Wallet</label>
+                                        <div class="radio-cards">
+                                            <div class="radio-card">
+                                                <input type="radio" id="esewa" name="wallet" value="esewa" checked>
+                                                <label for="esewa">
+                                                    <i class="fas fa-wallet text-green"></i>
+                                                    <span>eSewa</span>
+                                                </label>
+                                            </div>
+                                            <div class="radio-card">
+                                                <input type="radio" id="khalti" name="wallet" value="khalti">
+                                                <label for="khalti">
+                                                    <i class="fas fa-wallet text-purple"></i>
+                                                    <span>Khalti</span>
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="esewa-fields">
+                                        <div class="form-group">
+                                            <label for="esewa-id">eSewa ID</label>
+                                            <input type="text" id="esewa-id" name="esewa-id">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="esewa-password">eSewa Password</label>
+                                            <input type="password" id="esewa-password" name="esewa-password">
+                                        </div>
+                                    </div>
+                                    <div id="khalti-fields" style="display: none;">
+                                        <div class="form-group">
+                                            <label for="khalti-id">Khalti ID</label>
+                                            <input type="text" id="khalti-id" name="khalti-id">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="khalti-pin">Khalti PIN</label>
+                                            <input type="password" id="khalti-pin" name="khalti-pin">
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="payment-tab-content" id="cash-tab">
+                                    <div class="cash-info">
+                                        <i class="fas fa-money-bill-wave"></i>
+                                        <h3>Cash on Pickup</h3>
+                                        <p>Pay with cash when you pick up your order. Please bring the exact amount as we may not have change available.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="order-summary-sidebar">
+                    <div class="order-summary-card">
+                        <h2>Order Summary</h2>
+                        <div class="summary-items" id="checkout-items">
+                            <!-- Order items will be loaded here via JavaScript -->
+                        </div>
+                        <div class="summary-totals">
+                            <div class="summary-item">
+                                <span>Subtotal</span>
+                                <span id="checkout-subtotal">Rs. 0</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Service Charge (5%)</span>
+                                <span id="checkout-service-charge">Rs. 0</span>
+                            </div>
+                            <div class="summary-item total">
+                                <span>Total</span>
+                                <span id="checkout-total">Rs. 0</span>
+                            </div>
+                        </div>
+                        <button type="submit" form="checkout-form" class="btn btn-primary btn-block">Complete Order</button>
+                    </div>
+
+                    <div class="help-card">
+                        <h2>Need Help?</h2>
+                        <p>If you have any questions about your order, please contact our support team at:</p>
+                        <p><span class="font-medium">Phone:</span> +977-1-XXXXXXX</p>
+                        <p><span class="font-medium">Email:</span> support@campuscanteen.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h3>Campus Canteen</h3>
+                    <p>Your go-to place for delicious meals on campus. Order online and skip the wait!</p>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Main Campus Building, University Road</p>
+                        <p><i class="fas fa-phone"></i> +977-1-XXXXXXX</p>
+                        <p><i class="fas fa-envelope"></i> info@campuscanteen.com</p>
+                    </div>
+                </div>
+                <div class="footer-section links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="orders.html">Track Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section hours">
+                    <h3>Opening Hours</h3>
+                    <ul>
+                        <li>Monday - Friday: 7:30 AM - 8:00 PM</li>
+                        <li>Saturday: 8:00 AM - 6:00 PM</li>
+                        <li>Sunday: Closed</li>
+                    </ul>
+                </div>
+                <div class="footer-section newsletter">
+                    <h3>Subscribe to Newsletter</h3>
+                    <p>Get updates on special offers and new menu items</p>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Campus Canteen. All rights reserved.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="checkout.js"></script>
+</body>
+</html>
